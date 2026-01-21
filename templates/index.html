@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Oyunu</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-purple-500 to-indigo-600 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white rounded-2xl shadow-xl p-8 w-96 text-center">
+        <h1 class="text-3xl font-bold mb-6 text-gray-800">
+            🎮 Oyuna Hoş Geldiniz
+        </h1>
+
+        <form method="POST" class="space-y-4">
+            <button
+                type="submit"
+                name="secim"
+                value="1"
+                class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-2 rounded-xl transition"
+            >
+                Oyna
+            </button>
+
+            <button
+                type="submit"
+                name="secim"
+                value="2"
+                class="w-full bg-red-500 hover:bg-red-600 text-white font-semibold py-2 rounded-xl transition"
+            >
+                Çıkış
+            </button>
+        </form>
+
+        <div class="mt-6 text-gray-700">
+    <p>🎮 Oyna tıklanma: <strong>{{ oyna }}</strong></p>
+    <p>🚪 Çıkış tıklanma: <strong>{{ cikis }}</strong></p>
+</div>
+</div>
+</body>
+</html>
+
